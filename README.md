@@ -1,6 +1,6 @@
 # 🧠 Metal Surface Defect Classification using CNN
 
-Deep learning image classification project using PyTorch to automatically classify **6 types of metal surface defects**, achieving **96.4% test accuracy**.
+Deep learning image classification project using PyTorch to automatically classify **6 types of metal surface defects**, achieving **96.4% test accuracy** with a pretrained ResNet-18.
 
 ---
 
@@ -24,8 +24,8 @@ The project followed a complete image classification workflow:
 
 ### 2. Model Development
 
-- Built a Convolutional Neural Network (CNN) using **PyTorch**
-- Trained the model to distinguish between different surface defect types
+- Built a Convolutional Neural Network (CNN) from scratch using **PyTorch** as a baseline (89% test accuracy)
+- Applied transfer learning with a pretrained **ResNet-18**, freezing the pretrained layers and training the final layers on the defect images
 - Used GPU-based training to accelerate model development
 
 ### 3. Model Evaluation
@@ -40,7 +40,8 @@ The project followed a complete image classification workflow:
 
 | Metric | Result |
 |---|---:|
-| Test Accuracy | **96.4%** |
+| Test Accuracy (ResNet-18) | **96.4%** |
+| Test Accuracy (custom CNN) | **89%** |
 | Number of Classes | **6** |
 | Test Images | **360** |
 
